@@ -1,0 +1,36 @@
+Shelf
+Copyright (c) 2026 TheWhitelock. All rights reserved.
+
+Shelf is freeware: it costs nothing, and you may use it under the terms below.
+
+1. Using Shelf
+   You may install and use Shelf on as many computers as you like.
+
+2. Sharing Shelf
+   You may share the link to Shelf's download page, and unmodified copies of its
+   installer, as long as you do not charge for them. Shelf may not be sold, rented
+   out, or bundled with anything that is sold.
+
+3. Source code
+   Shelf's source code is not published and is not part of this licence.
+
+4. Other people's work
+   Shelf contains open-source components. They stay under their own licences, which
+   are listed with their full texts in THIRD-PARTY-NOTICES.txt. Nothing in this
+   licence limits the rights those licences give you.
+
+5. Your data
+   What you record in Shelf is stored on your own computer and stays yours.
+
+6. No warranty
+   SHELF IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE AND NONINFRINGEMENT. TO THE EXTENT THE LAW ALLOWS, THE AUTHOR
+   IS NOT LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING LOSS OF DATA,
+   ARISING FROM THE USE OF SHELF.
+
+Shelf is not affiliated with, endorsed by or sponsored by Valve Corporation,
+HowLongToBeat or Metacritic. Steam and the Steam logo are trademarks and/or
+registered trademarks of Valve Corporation; all other trademarks belong to their
+owners. Shelf reads your Steam data through the Steam Web API with your own key;
+by requesting that key you accept Valve's Steam Web API Terms of Use.
