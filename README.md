@@ -45,9 +45,10 @@ Prefer to type your games in by hand? Choose **start with an empty shelf**.
   version number at the top of Shelf shows the exact folder.
 - Shelf backs the database up every hour into the `backups` folder there and keeps the
   last twelve.
-- Shelf goes online for three things only: reading your games from Steam, looking up
-  playtimes on HowLongToBeat, and checking this page for a newer version. There is no
-  account, and nothing about you is sent anywhere else.
+- Shelf goes online for two things only: reading your games from Steam, together with
+  what Steam publishes about them (store details, and how long reviewers played), and
+  checking this page for a newer version. There is no account, and nothing about you is
+  sent anywhere else.
 
 ## Updates
 
